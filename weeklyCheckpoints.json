@@ -69,6 +69,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 275,
+      "avgClearPrice": 161.64,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 275,
+      "avgClearPrice": 161.64,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "me-discovery-booster-case": [
@@ -135,6 +155,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 1290,
+      "avgClearPrice": 1000,
+      "lowestDrop": 1290,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1290,
+      "avgClearPrice": 1000,
+      "lowestDrop": 1290,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 1290,
       "avgClearPrice": 1000,
       "lowestDrop": 1290,
@@ -213,6 +253,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -51.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 56,
+      "avgClearPrice": 56,
+      "lowestDrop": 56,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 56,
+      "avgClearPrice": 56,
+      "lowestDrop": 56,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "me-discovery-etb-case": [
@@ -285,6 +345,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -51.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 560,
+      "avgClearPrice": 560,
+      "lowestDrop": 560,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 560,
+      "avgClearPrice": 560,
+      "lowestDrop": 560,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "me-pitch-black-booster-box": [
@@ -357,6 +437,26 @@
       "clearedCount": 0,
       "topStore": "Amazon",
       "wowDeltaPct": -1.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 182.43,
+      "avgClearPrice": 154.99,
+      "lowestDrop": 154.99,
+      "clearedCount": 0,
+      "topStore": "Stomping Grounds",
+      "wowDeltaPct": -1.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 186.92,
+      "avgClearPrice": 161.5,
+      "lowestDrop": 149.99,
+      "clearedCount": 0,
+      "topStore": "CardsHQ",
+      "wowDeltaPct": 2.5
     }
   ],
   "me-pitch-black-booster-case": [
@@ -424,6 +524,26 @@
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
       "marketPrice": 1199.95,
+      "avgClearPrice": 999,
+      "lowestDrop": 1099.75,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1099.95,
+      "avgClearPrice": 999,
+      "lowestDrop": 1099.75,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -8.3
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1099.95,
       "avgClearPrice": 999,
       "lowestDrop": 1099.75,
       "clearedCount": 0,
@@ -501,6 +621,26 @@
       "clearedCount": 0,
       "topStore": "Over The Brick",
       "wowDeltaPct": -1.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 73.3,
+      "avgClearPrice": 60,
+      "lowestDrop": 46.88,
+      "clearedCount": 1,
+      "topStore": "MinMaxGames",
+      "wowDeltaPct": -1.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 72.27,
+      "avgClearPrice": 59.99,
+      "lowestDrop": 46.88,
+      "clearedCount": 0,
+      "topStore": "PokeGirl CC",
+      "wowDeltaPct": -1.4
     }
   ],
   "me-pitch-black-etb-case": [
@@ -573,6 +713,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 25
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 699.95,
+      "avgClearPrice": 653,
+      "lowestDrop": 699.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -30
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 699.95,
+      "avgClearPrice": 653,
+      "lowestDrop": 699.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
     }
   ],
   "me-phantasmal-flames-booster-box": [
@@ -645,6 +805,26 @@
       "clearedCount": 0,
       "topStore": "Derium and Wifey",
       "wowDeltaPct": 4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 396.85,
+      "avgClearPrice": 344,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Awesome CCG",
+      "wowDeltaPct": -5.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 365.77,
+      "avgClearPrice": 344,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "MinMaxGames",
+      "wowDeltaPct": -7.8
     }
   ],
   "me-phantasmal-flames-booster-case": [
@@ -711,6 +891,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 1470,
+      "avgClearPrice": 1250,
+      "lowestDrop": 1470,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1470,
+      "avgClearPrice": 1250,
+      "lowestDrop": 1470,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 1470,
       "avgClearPrice": 1250,
       "lowestDrop": 1470,
@@ -789,6 +989,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": -5.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 152.49,
+      "avgClearPrice": 133,
+      "lowestDrop": 59.99,
+      "clearedCount": 0,
+      "topStore": "Collectors Cafe",
+      "wowDeltaPct": 1.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 159.91,
+      "avgClearPrice": 133,
+      "lowestDrop": 59.99,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 4.9
     }
   ],
   "me-phantasmal-flames-etb-case": [
@@ -858,6 +1078,26 @@
       "marketPrice": 1599.95,
       "avgClearPrice": 1360,
       "lowestDrop": 1542.99,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1499.95,
+      "avgClearPrice": 1360,
+      "lowestDrop": 1499.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -6.3
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1499.95,
+      "avgClearPrice": 1360,
+      "lowestDrop": 1499.95,
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 0
@@ -933,6 +1173,26 @@
       "clearedCount": 0,
       "topStore": "Awesome CCG",
       "wowDeltaPct": -2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 177.66,
+      "avgClearPrice": 152,
+      "lowestDrop": 152,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -0.3
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 177.01,
+      "avgClearPrice": 149.99,
+      "lowestDrop": 149.99,
+      "clearedCount": 1,
+      "topStore": "Safari Zone",
+      "wowDeltaPct": -0.4
     }
   ],
   "me-perfect-order-booster-case": [
@@ -1005,6 +1265,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 5.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1009.33,
+      "avgClearPrice": 993,
+      "lowestDrop": 999.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -22.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1009.33,
+      "avgClearPrice": 993,
+      "lowestDrop": 999.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
     }
   ],
   "me-perfect-order-etb": [
@@ -1077,6 +1357,26 @@
       "clearedCount": 0,
       "topStore": "BAM Cards",
       "wowDeltaPct": 0.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 71.99,
+      "avgClearPrice": 54.99,
+      "lowestDrop": 58.29,
+      "clearedCount": 0,
+      "topStore": "Collectors Cafe",
+      "wowDeltaPct": -2.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 67.57,
+      "avgClearPrice": 54.99,
+      "lowestDrop": 58.29,
+      "clearedCount": 0,
+      "topStore": "PokeGirl CC",
+      "wowDeltaPct": -6.1
     }
   ],
   "me-perfect-order-etb-case": [
@@ -1149,6 +1449,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 25
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 699.95,
+      "avgClearPrice": 606,
+      "lowestDrop": 699.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -30
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 699.95,
+      "avgClearPrice": 606,
+      "lowestDrop": 699.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
     }
   ],
   "me-chaos-rising-booster-box": [
@@ -1221,6 +1541,26 @@
       "clearedCount": 0,
       "topStore": "Collector Store",
       "wowDeltaPct": -0.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 187.93,
+      "avgClearPrice": 161.64,
+      "lowestDrop": 140.92,
+      "clearedCount": 0,
+      "topStore": "CardPop USA",
+      "wowDeltaPct": -1.2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 182.05,
+      "avgClearPrice": 161.64,
+      "lowestDrop": 140.92,
+      "clearedCount": 0,
+      "topStore": "CardsHQ",
+      "wowDeltaPct": -3.1
     }
   ],
   "me-chaos-rising-booster-case": [
@@ -1293,6 +1633,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": -1.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1115.58,
+      "avgClearPrice": 951,
+      "lowestDrop": 1049.99,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -14.2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1115.58,
+      "avgClearPrice": 951,
+      "lowestDrop": 1049.99,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
     }
   ],
   "me-chaos-rising-etb": [
@@ -1365,6 +1725,26 @@
       "clearedCount": 0,
       "topStore": "Safari Zone",
       "wowDeltaPct": -0.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 75.83,
+      "avgClearPrice": 54.99,
+      "lowestDrop": 49.99,
+      "clearedCount": 0,
+      "topStore": "AVA TCG",
+      "wowDeltaPct": -2.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 74.58,
+      "avgClearPrice": 54.99,
+      "lowestDrop": 49.99,
+      "clearedCount": 0,
+      "topStore": "Stomping Grounds",
+      "wowDeltaPct": -1.6
     }
   ],
   "me-chaos-rising-etb-case": [
@@ -1436,6 +1816,26 @@
       "lowestDrop": 738.71,
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 699.95,
+      "avgClearPrice": 699.95,
+      "lowestDrop": 699.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -41.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 699.96,
+      "avgClearPrice": 699.95,
+      "lowestDrop": 649.99,
+      "clearedCount": 0,
+      "topStore": "Rip N Ship Arena",
       "wowDeltaPct": 0
     }
   ],
@@ -1509,6 +1909,26 @@
       "clearedCount": 5,
       "topStore": "Double Infinity Gaming",
       "wowDeltaPct": -6.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 199.46,
+      "avgClearPrice": 180,
+      "lowestDrop": 161.64,
+      "clearedCount": 0,
+      "topStore": "Mox Boarding House",
+      "wowDeltaPct": -5
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 189.08,
+      "avgClearPrice": 169.99,
+      "lowestDrop": 160,
+      "clearedCount": 0,
+      "topStore": "Awesome CCG",
+      "wowDeltaPct": -5.2
     }
   ],
   "me-delta-reign-booster-case": [
@@ -1581,6 +2001,26 @@
       "clearedCount": 0,
       "topStore": "AllPokeTCG",
       "wowDeltaPct": 14.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1211.21,
+      "avgClearPrice": 1096,
+      "lowestDrop": 1199.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -15.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1139.96,
+      "avgClearPrice": 1096,
+      "lowestDrop": 1099.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -5.9
     }
   ],
   "me-delta-reign-etb": [
@@ -1653,6 +2093,26 @@
       "clearedCount": 7,
       "topStore": "Safari Zone",
       "wowDeltaPct": -8.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 82.4,
+      "avgClearPrice": 70,
+      "lowestDrop": 50,
+      "clearedCount": 0,
+      "topStore": "Mox Boarding House",
+      "wowDeltaPct": -4.2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 80.12,
+      "avgClearPrice": 54.99,
+      "lowestDrop": 50,
+      "clearedCount": 0,
+      "topStore": "TCG Stadium",
+      "wowDeltaPct": -2.8
     }
   ],
   "me-delta-reign-etb-case": [
@@ -1725,6 +2185,26 @@
       "clearedCount": 0,
       "topStore": "AllPokeTCG",
       "wowDeltaPct": 2.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 774.33,
+      "avgClearPrice": 749.95,
+      "lowestDrop": 749.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -20.2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 782.46,
+      "avgClearPrice": 749.95,
+      "lowestDrop": 749.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 1
     }
   ],
   "me-ascended-heroes-etb": [
@@ -1797,6 +2277,26 @@
       "clearedCount": 0,
       "topStore": "CardsHQ",
       "wowDeltaPct": -8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 142.62,
+      "avgClearPrice": 60,
+      "lowestDrop": 95,
+      "clearedCount": 0,
+      "topStore": "Double Infinity Gaming",
+      "wowDeltaPct": -1.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 140.14,
+      "avgClearPrice": 60,
+      "lowestDrop": 95,
+      "clearedCount": 0,
+      "topStore": "Derium and Wifey",
+      "wowDeltaPct": -1.7
     }
   ],
   "me-ascended-heroes-etb-case": [
@@ -1864,6 +2364,26 @@
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
       "marketPrice": 1799.95,
+      "avgClearPrice": 704,
+      "lowestDrop": 499,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1499.95,
+      "avgClearPrice": 704,
+      "lowestDrop": 499,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -16.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1499.95,
       "avgClearPrice": 704,
       "lowestDrop": 499,
       "clearedCount": 0,
@@ -1941,6 +2461,26 @@
       "clearedCount": 0,
       "topStore": "CardDog TCG",
       "wowDeltaPct": 5.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 87.88,
+      "avgClearPrice": 32,
+      "lowestDrop": 64.99,
+      "clearedCount": 0,
+      "topStore": "Collectors Cafe",
+      "wowDeltaPct": -4.8
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 85.07,
+      "avgClearPrice": 32,
+      "lowestDrop": 64.99,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": -3.2
     }
   ],
   "me-30th-celebration-etb": [
@@ -2013,6 +2553,26 @@
       "clearedCount": 0,
       "topStore": "TCG Stadium",
       "wowDeltaPct": 1.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 128.57,
+      "avgClearPrice": 70,
+      "lowestDrop": 89.99,
+      "clearedCount": 0,
+      "topStore": "Zulus Games",
+      "wowDeltaPct": -4.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 130.51,
+      "avgClearPrice": 70,
+      "lowestDrop": 89.99,
+      "clearedCount": 0,
+      "topStore": "Safari Zone",
+      "wowDeltaPct": 1.5
     }
   ],
   "me-30th-celebration-etb-case": [
@@ -2085,6 +2645,26 @@
       "clearedCount": 0,
       "topStore": "AllPokeTCG",
       "wowDeltaPct": 10
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1162.46,
+      "avgClearPrice": 999.99,
+      "lowestDrop": 999.99,
+      "clearedCount": 0,
+      "topStore": "AllPokeTCG",
+      "wowDeltaPct": -19.8
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1199.95,
+      "avgClearPrice": 1002,
+      "lowestDrop": 999.99,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 3.2
     }
   ],
   "me-30th-celebration-bundle": [
@@ -2157,6 +2737,26 @@
       "clearedCount": 1,
       "topStore": "Target [BIG-BOX RESTOCK RADAR]",
       "wowDeltaPct": -9.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 66.25,
+      "avgClearPrice": 32,
+      "lowestDrop": 32,
+      "clearedCount": 0,
+      "topStore": "Double Infinity Gaming",
+      "wowDeltaPct": -5.8
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 67.64,
+      "avgClearPrice": 32,
+      "lowestDrop": 32,
+      "clearedCount": 0,
+      "topStore": "Collector Store",
+      "wowDeltaPct": 2.1
     }
   ],
   "sv-base-booster-box": [
@@ -2229,6 +2829,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 10.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 367.03,
+      "avgClearPrice": 283,
+      "lowestDrop": 262.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 307.34,
+      "avgClearPrice": 283,
+      "lowestDrop": 262.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": -16.3
     }
   ],
   "sv-base-booster-case": [
@@ -2295,6 +2915,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 870,
+      "avgClearPrice": 808,
+      "lowestDrop": 870,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 870,
+      "avgClearPrice": 808,
+      "lowestDrop": 870,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 870,
       "avgClearPrice": 808,
       "lowestDrop": 870,
@@ -2373,6 +3013,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 25
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 143.75,
+      "avgClearPrice": 52,
+      "lowestDrop": 52,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 150.75,
+      "avgClearPrice": 52,
+      "lowestDrop": 52,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 4.9
     }
   ],
   "sv-base-koraidon-etb-case": [
@@ -2445,6 +3105,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 17.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1350,
+      "avgClearPrice": 520,
+      "lowestDrop": 520,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1350,
+      "avgClearPrice": 520,
+      "lowestDrop": 520,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-base-miraidon-etb": [
@@ -2517,6 +3197,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 27.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 148.75,
+      "avgClearPrice": 52,
+      "lowestDrop": 52,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 1.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 143.16,
+      "avgClearPrice": 52,
+      "lowestDrop": 52,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": -3.8
     }
   ],
   "sv-base-miraidon-etb-case": [
@@ -2589,6 +3289,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 24.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1434,
+      "avgClearPrice": 520,
+      "lowestDrop": 520,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1434,
+      "avgClearPrice": 520,
+      "lowestDrop": 520,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-paldea-evolved-booster-box": [
@@ -2661,6 +3381,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 6.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 484.36,
+      "avgClearPrice": 384,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "CardsHQ",
+      "wowDeltaPct": 0.5
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 488.74,
+      "avgClearPrice": 384,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Collector Store",
+      "wowDeltaPct": 0.9
     }
   ],
   "sv-paldea-evolved-booster-case": [
@@ -2727,6 +3467,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 1260,
+      "avgClearPrice": 1071,
+      "lowestDrop": 1260,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1260,
+      "avgClearPrice": 1071,
+      "lowestDrop": 1260,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 1260,
       "avgClearPrice": 1071,
       "lowestDrop": 1260,
@@ -2805,6 +3565,26 @@
       "clearedCount": 0,
       "topStore": "Collector Store",
       "wowDeltaPct": -2.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 202.7,
+      "avgClearPrice": 180,
+      "lowestDrop": 68,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": -4.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 194.99,
+      "avgClearPrice": 180,
+      "lowestDrop": 68,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": -3.8
     }
   ],
   "sv-paldea-evolved-etb-case": [
@@ -2877,6 +3657,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -5.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2050,
+      "avgClearPrice": 680,
+      "lowestDrop": 680,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2050,
+      "avgClearPrice": 680,
+      "lowestDrop": 680,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-obsidian-flames-booster-box": [
@@ -2949,6 +3749,26 @@
       "clearedCount": 0,
       "topStore": "Common Lands",
       "wowDeltaPct": 10.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 378.33,
+      "avgClearPrice": 336,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": -13.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 390.76,
+      "avgClearPrice": 336,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Derium and Wifey",
+      "wowDeltaPct": 3.3
     }
   ],
   "sv-obsidian-flames-booster-case": [
@@ -3021,6 +3841,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -55.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1050,
+      "avgClearPrice": 1050,
+      "lowestDrop": 1050,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1050,
+      "avgClearPrice": 1050,
+      "lowestDrop": 1050,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-obsidian-flames-etb": [
@@ -3093,6 +3933,26 @@
       "clearedCount": 0,
       "topStore": "Common Lands",
       "wowDeltaPct": 4.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 285.58,
+      "avgClearPrice": 200,
+      "lowestDrop": 100,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": 0.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 266.94,
+      "avgClearPrice": 200,
+      "lowestDrop": 100,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": -6.5
     }
   ],
   "sv-obsidian-flames-etb-case": [
@@ -3165,6 +4025,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 284.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2500,
+      "avgClearPrice": 585,
+      "lowestDrop": 650,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2500,
+      "avgClearPrice": 585,
+      "lowestDrop": 650,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-151-etb": [
@@ -3231,6 +4111,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 75,
+      "avgClearPrice": 75,
+      "lowestDrop": 75,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 75,
+      "avgClearPrice": 75,
+      "lowestDrop": 75,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 75,
       "avgClearPrice": 75,
       "lowestDrop": 75,
@@ -3309,6 +4209,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -57.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 750,
+      "avgClearPrice": 750,
+      "lowestDrop": 750,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 750,
+      "avgClearPrice": 750,
+      "lowestDrop": 750,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-151-bundle": [
@@ -3381,6 +4301,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 164,
+      "avgClearPrice": 32,
+      "lowestDrop": 80,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 164,
+      "avgClearPrice": 32,
+      "lowestDrop": 80,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-paradox-rift-booster-box": [
@@ -3453,6 +4393,26 @@
       "clearedCount": 0,
       "topStore": "Elite4 TCG",
       "wowDeltaPct": 1.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 308.47,
+      "avgClearPrice": 257,
+      "lowestDrop": 264.25,
+      "clearedCount": 0,
+      "topStore": "Elite4 TCG",
+      "wowDeltaPct": 0.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 281.24,
+      "avgClearPrice": 257,
+      "lowestDrop": 260.75,
+      "clearedCount": 0,
+      "topStore": "Awesome CCG",
+      "wowDeltaPct": -8.8
     }
   ],
   "sv-paradox-rift-booster-case": [
@@ -3525,6 +4485,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -45.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 870,
+      "avgClearPrice": 783,
+      "lowestDrop": 870,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 870,
+      "avgClearPrice": 783,
+      "lowestDrop": 870,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-paradox-rift-roaring-etb": [
@@ -3597,6 +4577,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 25.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 144.75,
+      "avgClearPrice": 48,
+      "lowestDrop": 48,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 146,
+      "avgClearPrice": 48,
+      "lowestDrop": 48,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0.9
     }
   ],
   "sv-paradox-rift-roaring-etb-case": [
@@ -3669,6 +4669,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 30.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1500,
+      "avgClearPrice": 480,
+      "lowestDrop": 480,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1500,
+      "avgClearPrice": 480,
+      "lowestDrop": 480,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-paradox-rift-valiant-etb": [
@@ -3741,6 +4761,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 13.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 130.99,
+      "avgClearPrice": 48,
+      "lowestDrop": 48,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 149.99,
+      "avgClearPrice": 48,
+      "lowestDrop": 48,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 14.5
     }
   ],
   "sv-paradox-rift-valiant-etb-case": [
@@ -3813,6 +4853,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 15.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1330,
+      "avgClearPrice": 480,
+      "lowestDrop": 480,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1330,
+      "avgClearPrice": 480,
+      "lowestDrop": 480,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-paldean-fates-etb": [
@@ -3879,6 +4939,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 60,
+      "avgClearPrice": 60,
+      "lowestDrop": 60,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 60,
+      "avgClearPrice": 60,
+      "lowestDrop": 60,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 60,
       "avgClearPrice": 60,
       "lowestDrop": 60,
@@ -3957,6 +5037,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -47.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 600,
+      "avgClearPrice": 600,
+      "lowestDrop": 600,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 600,
+      "avgClearPrice": 600,
+      "lowestDrop": 600,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-paldean-fates-bundle": [
@@ -4029,6 +5129,26 @@
       "clearedCount": 0,
       "topStore": "Kanzen Games",
       "wowDeltaPct": -25.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 130.53,
+      "avgClearPrice": 32,
+      "lowestDrop": 80,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 130.53,
+      "avgClearPrice": 32,
+      "lowestDrop": 80,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": 0
     }
   ],
   "sv-temporal-forces-booster-box": [
@@ -4101,6 +5221,26 @@
       "clearedCount": 0,
       "topStore": "Common Lands",
       "wowDeltaPct": 2.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 332.14,
+      "avgClearPrice": 279,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "AVA TCG",
+      "wowDeltaPct": -1.5
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 344.69,
+      "avgClearPrice": 279,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Awesome CCG",
+      "wowDeltaPct": 3.8
     }
   ],
   "sv-temporal-forces-booster-case": [
@@ -4173,6 +5313,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -51.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 960,
+      "avgClearPrice": 960,
+      "lowestDrop": 960,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 960,
+      "avgClearPrice": 960,
+      "lowestDrop": 960,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-temporal-forces-wake-etb": [
@@ -4245,6 +5405,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 21.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 141.08,
+      "avgClearPrice": 50,
+      "lowestDrop": 50,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0.8
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 144.12,
+      "avgClearPrice": 50,
+      "lowestDrop": 50,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 2.2
     }
   ],
   "sv-temporal-forces-wake-etb-case": [
@@ -4317,6 +5497,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 21.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1398,
+      "avgClearPrice": 500,
+      "lowestDrop": 500,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1398,
+      "avgClearPrice": 500,
+      "lowestDrop": 500,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-temporal-forces-leaves-etb": [
@@ -4389,6 +5589,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 12.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 129.87,
+      "avgClearPrice": 50,
+      "lowestDrop": 50,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 129.88,
+      "avgClearPrice": 50,
+      "lowestDrop": 50,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-temporal-forces-leaves-etb-case": [
@@ -4461,6 +5681,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 13
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1300,
+      "avgClearPrice": 500,
+      "lowestDrop": 500,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1300,
+      "avgClearPrice": 500,
+      "lowestDrop": 500,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-twilight-masquerade-booster-box": [
@@ -4533,6 +5773,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": -0.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 342.95,
+      "avgClearPrice": 294,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": -0.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 350.69,
+      "avgClearPrice": 294,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 2.3
     }
   ],
   "sv-twilight-masquerade-booster-case": [
@@ -4605,6 +5865,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -36.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1290,
+      "avgClearPrice": 1290,
+      "lowestDrop": 1290,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1290,
+      "avgClearPrice": 1290,
+      "lowestDrop": 1290,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-twilight-masquerade-etb": [
@@ -4677,6 +5957,26 @@
       "clearedCount": 0,
       "topStore": "Stomping Grounds",
       "wowDeltaPct": 2.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 110.3,
+      "avgClearPrice": 95,
+      "lowestDrop": 94.99,
+      "clearedCount": 0,
+      "topStore": "MinMaxGames",
+      "wowDeltaPct": -0.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 109.81,
+      "avgClearPrice": 97,
+      "lowestDrop": 94.99,
+      "clearedCount": 0,
+      "topStore": "Double Infinity Gaming",
+      "wowDeltaPct": -0.4
     }
   ],
   "sv-twilight-masquerade-etb-case": [
@@ -4749,6 +6049,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 2.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1177.47,
+      "avgClearPrice": 1018,
+      "lowestDrop": 1099.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -4.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1177.47,
+      "avgClearPrice": 1018,
+      "lowestDrop": 1099.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
     }
   ],
   "sv-shrouded-fable-etb": [
@@ -4821,6 +6141,26 @@
       "clearedCount": 0,
       "topStore": "CardsHQ",
       "wowDeltaPct": 1.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 127.48,
+      "avgClearPrice": 114.99,
+      "lowestDrop": 105.75,
+      "clearedCount": 0,
+      "topStore": "CardsHQ",
+      "wowDeltaPct": -0.6
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 131.83,
+      "avgClearPrice": 114.99,
+      "lowestDrop": 104.99,
+      "clearedCount": 0,
+      "topStore": "CardsHQ",
+      "wowDeltaPct": 3.4
     }
   ],
   "sv-shrouded-fable-etb-case": [
@@ -4893,6 +6233,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -1.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1350,
+      "avgClearPrice": 480,
+      "lowestDrop": 480,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1350,
+      "avgClearPrice": 480,
+      "lowestDrop": 480,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-shrouded-fable-bundle": [
@@ -4965,6 +6325,26 @@
       "clearedCount": 0,
       "topStore": "Common Lands",
       "wowDeltaPct": -5.2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 55.32,
+      "avgClearPrice": 32,
+      "lowestDrop": 46,
+      "clearedCount": 0,
+      "topStore": "Collector Store",
+      "wowDeltaPct": -4.3
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 60.25,
+      "avgClearPrice": 32,
+      "lowestDrop": 44.99,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 8.9
     }
   ],
   "sv-stellar-crown-booster-box": [
@@ -5037,6 +6417,26 @@
       "clearedCount": 0,
       "topStore": "Oaks Poke Box",
       "wowDeltaPct": 10.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 325.92,
+      "avgClearPrice": 269,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Oaks Poke Box",
+      "wowDeltaPct": -6.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 309.5,
+      "avgClearPrice": 269,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Oaks Poke Box",
+      "wowDeltaPct": -5
     }
   ],
   "sv-stellar-crown-booster-case": [
@@ -5109,6 +6509,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -49.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 930,
+      "avgClearPrice": 930,
+      "lowestDrop": 930,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 930,
+      "avgClearPrice": 930,
+      "lowestDrop": 930,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-stellar-crown-etb": [
@@ -5181,6 +6601,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": -1.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 175.71,
+      "avgClearPrice": 142,
+      "lowestDrop": 54,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": 12.8
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 146.21,
+      "avgClearPrice": 139.99,
+      "lowestDrop": 54,
+      "clearedCount": 0,
+      "topStore": "Mystic TCG",
+      "wowDeltaPct": -16.8
     }
   ],
   "sv-stellar-crown-etb-case": [
@@ -5253,6 +6693,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -5.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1590,
+      "avgClearPrice": 540,
+      "lowestDrop": 540,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1590,
+      "avgClearPrice": 540,
+      "lowestDrop": 540,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-surging-sparks-booster-box": [
@@ -5325,6 +6785,26 @@
       "clearedCount": 0,
       "topStore": "CardPop USA",
       "wowDeltaPct": 2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 299.83,
+      "avgClearPrice": 258,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": -3.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 315,
+      "avgClearPrice": 258,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 5.1
     }
   ],
   "sv-surging-sparks-booster-case": [
@@ -5397,6 +6877,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -27.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1410,
+      "avgClearPrice": 1410,
+      "lowestDrop": 1410,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1410,
+      "avgClearPrice": 1410,
+      "lowestDrop": 1410,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "sv-surging-sparks-etb": [
@@ -5469,6 +6969,26 @@
       "clearedCount": 2,
       "topStore": "Collector Store",
       "wowDeltaPct": -3.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 129.46,
+      "avgClearPrice": 115,
+      "lowestDrop": 110,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 4.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 136.83,
+      "avgClearPrice": 115,
+      "lowestDrop": 110,
+      "clearedCount": 0,
+      "topStore": "Derium and Wifey",
+      "wowDeltaPct": 5.7
     }
   ],
   "sv-surging-sparks-etb-case": [
@@ -5541,6 +7061,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1299.95,
+      "avgClearPrice": 1105,
+      "lowestDrop": 1299.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1399.95,
+      "avgClearPrice": 1105,
+      "lowestDrop": 1299.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 7.7
     }
   ],
   "sv-prismatic-evolutions-etb": [
@@ -5613,6 +7153,26 @@
       "clearedCount": 1,
       "topStore": "Safari Zone",
       "wowDeltaPct": -3.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 133.49,
+      "avgClearPrice": 99.99,
+      "lowestDrop": 50,
+      "clearedCount": 1,
+      "topStore": "CardPop USA",
+      "wowDeltaPct": -3.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 138.25,
+      "avgClearPrice": 109.49,
+      "lowestDrop": 50,
+      "clearedCount": 0,
+      "topStore": "Face to Face Games",
+      "wowDeltaPct": 3.6
     }
   ],
   "sv-prismatic-evolutions-etb-case": [
@@ -5681,6 +7241,26 @@
       "timestamp": 1794808352711,
       "marketPrice": 1499.95,
       "avgClearPrice": 1275,
+      "lowestDrop": 499,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1199.95,
+      "avgClearPrice": 1199.95,
+      "lowestDrop": 499,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -20
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1199.95,
+      "avgClearPrice": 1199.95,
       "lowestDrop": 499,
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
@@ -5757,6 +7337,26 @@
       "clearedCount": 0,
       "topStore": "Common Lands",
       "wowDeltaPct": -4.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 87.87,
+      "avgClearPrice": 32,
+      "lowestDrop": 60,
+      "clearedCount": 0,
+      "topStore": "Common Lands",
+      "wowDeltaPct": 4.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 87.01,
+      "avgClearPrice": 32,
+      "lowestDrop": 60,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": -1
     }
   ],
   "sv-journey-together-booster-box": [
@@ -5829,6 +7429,26 @@
       "clearedCount": 1,
       "topStore": "Safari Zone",
       "wowDeltaPct": -6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 230.43,
+      "avgClearPrice": 187.5,
+      "lowestDrop": 156.58,
+      "clearedCount": 0,
+      "topStore": "Elite4 TCG",
+      "wowDeltaPct": 1.3
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 222.39,
+      "avgClearPrice": 179.99,
+      "lowestDrop": 156.58,
+      "clearedCount": 0,
+      "topStore": "Collector Store",
+      "wowDeltaPct": -3.5
     }
   ],
   "sv-journey-together-booster-case": [
@@ -5901,6 +7521,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 2.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1479.97,
+      "avgClearPrice": 1299.95,
+      "lowestDrop": 1225,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -6.8
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1399.95,
+      "avgClearPrice": 1315,
+      "lowestDrop": 1225,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -5.4
     }
   ],
   "sv-journey-together-etb": [
@@ -5973,6 +7613,26 @@
       "clearedCount": 0,
       "topStore": "Oaks Poke Box",
       "wowDeltaPct": 1.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 137.96,
+      "avgClearPrice": 120,
+      "lowestDrop": 72,
+      "clearedCount": 0,
+      "topStore": "Oaks Poke Box",
+      "wowDeltaPct": 0.5
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 140.18,
+      "avgClearPrice": 120,
+      "lowestDrop": 72,
+      "clearedCount": 0,
+      "topStore": "Oaks Poke Box",
+      "wowDeltaPct": 1.6
     }
   ],
   "sv-journey-together-etb-case": [
@@ -6045,6 +7705,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 7.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1499.95,
+      "avgClearPrice": 1190,
+      "lowestDrop": 1399.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1399.95,
+      "avgClearPrice": 1190,
+      "lowestDrop": 1399.95,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -6.7
     }
   ],
   "sv-destined-rivals-booster-box": [
@@ -6117,6 +7797,26 @@
       "clearedCount": 1,
       "topStore": "Safari Zone",
       "wowDeltaPct": -2.2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 413.98,
+      "avgClearPrice": 348,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": -3.5
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 398.63,
+      "avgClearPrice": 348,
+      "lowestDrop": 275,
+      "clearedCount": 0,
+      "topStore": "Mystic TCG",
+      "wowDeltaPct": -3.7
     }
   ],
   "sv-destined-rivals-booster-case": [
@@ -6189,6 +7889,26 @@
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
       "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2499.95,
+      "avgClearPrice": 2499.95,
+      "lowestDrop": 2196.99,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -16.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2640.59,
+      "avgClearPrice": 2499.95,
+      "lowestDrop": 2196.99,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 5.6
     }
   ],
   "sv-destined-rivals-etb": [
@@ -6261,6 +7981,26 @@
       "clearedCount": 3,
       "topStore": "CardsHQ",
       "wowDeltaPct": -0.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 116.52,
+      "avgClearPrice": 103.86,
+      "lowestDrop": 78.28,
+      "clearedCount": 3,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": -2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 113.04,
+      "avgClearPrice": 99.99,
+      "lowestDrop": 78.28,
+      "clearedCount": 0,
+      "topStore": "Poke-Collect",
+      "wowDeltaPct": -3
     }
   ],
   "sv-destined-rivals-etb-case": [
@@ -6329,6 +8069,26 @@
       "timestamp": 1794808352711,
       "marketPrice": 1499.95,
       "avgClearPrice": 1275,
+      "lowestDrop": 1120,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1199.95,
+      "avgClearPrice": 1199.95,
+      "lowestDrop": 1120,
+      "clearedCount": 0,
+      "topStore": "Black Wolf Collectibles",
+      "wowDeltaPct": -20
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1199.95,
+      "avgClearPrice": 1199.95,
       "lowestDrop": 1120,
       "clearedCount": 0,
       "topStore": "Black Wolf Collectibles",
@@ -6405,6 +8165,26 @@
       "clearedCount": 0,
       "topStore": "Collector Store",
       "wowDeltaPct": 7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 313.56,
+      "avgClearPrice": 253,
+      "lowestDrop": 267.04,
+      "clearedCount": 0,
+      "topStore": "Collectors Cafe",
+      "wowDeltaPct": -1.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 332.76,
+      "avgClearPrice": 253,
+      "lowestDrop": 267.04,
+      "clearedCount": 0,
+      "topStore": "Collector Store",
+      "wowDeltaPct": 6.1
     }
   ],
   "swsh-battle-styles-booster-case": [
@@ -6477,6 +8257,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -34.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1199.99,
+      "avgClearPrice": 1199.99,
+      "lowestDrop": 1199.99,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1199.99,
+      "avgClearPrice": 1199.99,
+      "lowestDrop": 1199.99,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-battle-styles-single-etb": [
@@ -6549,6 +8349,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -3.2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 150,
+      "avgClearPrice": 118,
+      "lowestDrop": 127.17,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 18
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 150,
+      "avgClearPrice": 118,
+      "lowestDrop": 127.17,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-battle-styles-single-etb-case": [
@@ -6621,6 +8441,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -3.2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1272,
+      "avgClearPrice": 1117,
+      "lowestDrop": 1272,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1272,
+      "avgClearPrice": 1117,
+      "lowestDrop": 1272,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-battle-styles-rapid-etb": [
@@ -6693,6 +8533,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -5.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 150,
+      "avgClearPrice": 121,
+      "lowestDrop": 126.04,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 19
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 126.95,
+      "avgClearPrice": 121,
+      "lowestDrop": 126.04,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": -15.4
     }
   ],
   "swsh-battle-styles-rapid-etb-case": [
@@ -6765,6 +8625,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -5.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1260,
+      "avgClearPrice": 1138,
+      "lowestDrop": 1260,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1260,
+      "avgClearPrice": 1138,
+      "lowestDrop": 1260,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-chilling-reign-booster-box": [
@@ -6837,6 +8717,26 @@
       "clearedCount": 0,
       "topStore": "1st Edition Collectibles",
       "wowDeltaPct": 2.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 485.83,
+      "avgClearPrice": 402,
+      "lowestDrop": 425,
+      "clearedCount": 0,
+      "topStore": "1st Edition Collectibles",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 478.86,
+      "avgClearPrice": 402,
+      "lowestDrop": 425,
+      "clearedCount": 0,
+      "topStore": "Collector Store",
+      "wowDeltaPct": -1.4
     }
   ],
   "swsh-chilling-reign-booster-case": [
@@ -6903,6 +8803,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 1150,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1150,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 1150,
       "avgClearPrice": 978,
       "lowestDrop": 1150,
@@ -6981,6 +8901,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 0.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 147.84,
+      "avgClearPrice": 132,
+      "lowestDrop": 146.99,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 147.84,
+      "avgClearPrice": 132,
+      "lowestDrop": 146.99,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-chilling-reign-shadow-etb-case": [
@@ -7053,6 +8993,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -2.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1478,
+      "avgClearPrice": 1290,
+      "lowestDrop": 1478,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1478,
+      "avgClearPrice": 1290,
+      "lowestDrop": 1478,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-chilling-reign-ice-etb": [
@@ -7125,6 +9085,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": -3.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 139.99,
+      "avgClearPrice": 130,
+      "lowestDrop": 128.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 139.99,
+      "avgClearPrice": 130,
+      "lowestDrop": 128.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-chilling-reign-ice-etb-case": [
@@ -7197,6 +9177,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1400,
+      "avgClearPrice": 1202,
+      "lowestDrop": 1400,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1400,
+      "avgClearPrice": 1202,
+      "lowestDrop": 1400,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-evolving-skies-booster-box": [
@@ -7269,6 +9269,26 @@
       "clearedCount": 0,
       "topStore": "Collectors Cafe",
       "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2734.35,
+      "avgClearPrice": 1995,
+      "lowestDrop": 1600,
+      "clearedCount": 0,
+      "topStore": "Collectors Cafe",
+      "wowDeltaPct": 9.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2487.49,
+      "avgClearPrice": 1995,
+      "lowestDrop": 1600,
+      "clearedCount": 0,
+      "topStore": "Spankys Card Shop",
+      "wowDeltaPct": -9
     }
   ],
   "swsh-evolving-skies-booster-case": [
@@ -7341,6 +9361,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": -11.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 17999.95,
+      "avgClearPrice": 15085,
+      "lowestDrop": 14221.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 15.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 18249.33,
+      "avgClearPrice": 15085,
+      "lowestDrop": 14221.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 1.4
     }
   ],
   "swsh-evolving-skies-etb": [
@@ -7413,6 +9453,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 2.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 526.35,
+      "avgClearPrice": 455,
+      "lowestDrop": 381.04,
+      "clearedCount": 0,
+      "topStore": "1st Edition Collectibles",
+      "wowDeltaPct": -5.6
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 534.32,
+      "avgClearPrice": 469,
+      "lowestDrop": 381.04,
+      "clearedCount": 0,
+      "topStore": "Collector Store",
+      "wowDeltaPct": 1.5
     }
   ],
   "swsh-evolving-skies-etb-case": [
@@ -7485,6 +9545,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 65
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 3630,
+      "avgClearPrice": 1870,
+      "lowestDrop": 2200,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 3630,
+      "avgClearPrice": 1870,
+      "lowestDrop": 2200,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-celebrations-etb": [
@@ -7557,6 +9637,26 @@
       "clearedCount": 0,
       "topStore": "CardsHQ",
       "wowDeltaPct": -1.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 361.24,
+      "avgClearPrice": 70,
+      "lowestDrop": 295.99,
+      "clearedCount": 0,
+      "topStore": "CardsHQ",
+      "wowDeltaPct": 2.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 340.38,
+      "avgClearPrice": 70,
+      "lowestDrop": 295.99,
+      "clearedCount": 0,
+      "topStore": "Poke-Collect",
+      "wowDeltaPct": -5.8
     }
   ],
   "swsh-celebrations-etb-case": [
@@ -7629,6 +9729,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 117.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2500,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2500,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-fusion-strike-booster-box": [
@@ -7701,6 +9821,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 9.7
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 974.15,
+      "avgClearPrice": 821,
+      "lowestDrop": 886.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": -8.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 972.46,
+      "avgClearPrice": 821,
+      "lowestDrop": 886.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": -0.2
     }
   ],
   "swsh-fusion-strike-booster-case": [
@@ -7767,6 +9907,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 1150,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1150,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 1150,
       "avgClearPrice": 978,
       "lowestDrop": 1150,
@@ -7845,6 +10005,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 5.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 380.61,
+      "avgClearPrice": 324,
+      "lowestDrop": 314.99,
+      "clearedCount": 0,
+      "topStore": "Stomping Grounds",
+      "wowDeltaPct": -2.8
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 350,
+      "avgClearPrice": 324,
+      "lowestDrop": 314.99,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": -8
     }
   ],
   "swsh-fusion-strike-etb-case": [
@@ -7917,6 +10097,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 155.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2500,
+      "avgClearPrice": 833,
+      "lowestDrop": 980,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2500,
+      "avgClearPrice": 833,
+      "lowestDrop": 980,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-brilliant-stars-booster-box": [
@@ -7989,6 +10189,26 @@
       "clearedCount": 0,
       "topStore": "CardsHQ",
       "wowDeltaPct": 15
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 774.92,
+      "avgClearPrice": 518.97,
+      "lowestDrop": 518.93,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": -4.5
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 834.98,
+      "avgClearPrice": 589,
+      "lowestDrop": 517.71,
+      "clearedCount": 0,
+      "topStore": "Derium and Wifey",
+      "wowDeltaPct": 7.8
     }
   ],
   "swsh-brilliant-stars-booster-case": [
@@ -8061,6 +10281,26 @@
       "clearedCount": 0,
       "topStore": "Kanzen Games",
       "wowDeltaPct": 272.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 4269.64,
+      "avgClearPrice": 978,
+      "lowestDrop": 3132.01,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": -0.4
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 4254.74,
+      "avgClearPrice": 978,
+      "lowestDrop": 3132.01,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": -0.3
     }
   ],
   "swsh-brilliant-stars-etb": [
@@ -8133,6 +10373,26 @@
       "clearedCount": 0,
       "topStore": "1st Edition Collectibles",
       "wowDeltaPct": 5.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 191.88,
+      "avgClearPrice": 61,
+      "lowestDrop": 154.9,
+      "clearedCount": 0,
+      "topStore": "Gorge Poke Shop",
+      "wowDeltaPct": -7.2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 181.67,
+      "avgClearPrice": 61,
+      "lowestDrop": 154.9,
+      "clearedCount": 0,
+      "topStore": "1st Edition Collectibles",
+      "wowDeltaPct": -5.3
     }
   ],
   "swsh-brilliant-stars-etb-case": [
@@ -8205,6 +10465,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 9.2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2095,
+      "avgClearPrice": 680,
+      "lowestDrop": 680,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2095,
+      "avgClearPrice": 680,
+      "lowestDrop": 680,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-astral-radiance-booster-box": [
@@ -8277,6 +10557,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -0.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 411.39,
+      "avgClearPrice": 353,
+      "lowestDrop": 390,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 411.39,
+      "avgClearPrice": 353,
+      "lowestDrop": 390,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-astral-radiance-booster-case": [
@@ -8343,6 +10643,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 2999.99,
+      "avgClearPrice": 2550,
+      "lowestDrop": 2509.86,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 2999.99,
+      "avgClearPrice": 2550,
+      "lowestDrop": 2509.86,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 2999.99,
       "avgClearPrice": 2550,
       "lowestDrop": 2509.86,
@@ -8421,6 +10741,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 155.78,
+      "avgClearPrice": 120,
+      "lowestDrop": 119,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 17.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 159.99,
+      "avgClearPrice": 120,
+      "lowestDrop": 119,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 2.7
     }
   ],
   "swsh-astral-radiance-etb-case": [
@@ -8493,6 +10833,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -33.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1190,
+      "avgClearPrice": 580,
+      "lowestDrop": 580,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1190,
+      "avgClearPrice": 580,
+      "lowestDrop": 580,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-pokemon-go-etb": [
@@ -8565,6 +10925,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": -15.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 195.57,
+      "avgClearPrice": 144,
+      "lowestDrop": 146.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 22.2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 186.07,
+      "avgClearPrice": 144,
+      "lowestDrop": 146.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": -4.9
     }
   ],
   "swsh-pokemon-go-etb-case": [
@@ -8637,6 +11017,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -24
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1650,
+      "avgClearPrice": 580,
+      "lowestDrop": 580,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1650,
+      "avgClearPrice": 580,
+      "lowestDrop": 580,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-lost-origin-booster-box": [
@@ -8709,6 +11109,26 @@
       "clearedCount": 0,
       "topStore": "Spankys Card Shop",
       "wowDeltaPct": 8.9
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 800.89,
+      "avgClearPrice": 619,
+      "lowestDrop": 666.95,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 1.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 801.24,
+      "avgClearPrice": 619,
+      "lowestDrop": 666.95,
+      "clearedCount": 0,
+      "topStore": "CardsHQ",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-lost-origin-booster-case": [
@@ -8775,6 +11195,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 1150,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1150,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 1150,
       "avgClearPrice": 978,
       "lowestDrop": 1150,
@@ -8853,6 +11293,26 @@
       "clearedCount": 0,
       "topStore": "1st Edition Collectibles",
       "wowDeltaPct": -67.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 206.7,
+      "avgClearPrice": 198,
+      "lowestDrop": 175,
+      "clearedCount": 0,
+      "topStore": "Victory Road Collections",
+      "wowDeltaPct": 187.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 209.14,
+      "avgClearPrice": 198,
+      "lowestDrop": 175,
+      "clearedCount": 0,
+      "topStore": "Victory Road Collections",
+      "wowDeltaPct": 1.2
     }
   ],
   "swsh-lost-origin-etb-case": [
@@ -8925,6 +11385,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -67.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 720,
+      "avgClearPrice": 720,
+      "lowestDrop": 720,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 720,
+      "avgClearPrice": 720,
+      "lowestDrop": 720,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-silver-tempest-booster-box": [
@@ -8997,6 +11477,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 0.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 510.86,
+      "avgClearPrice": 441,
+      "lowestDrop": 462.06,
+      "clearedCount": 0,
+      "topStore": "Kanzen Games",
+      "wowDeltaPct": -2.1
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 533.1,
+      "avgClearPrice": 441,
+      "lowestDrop": 460.97,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 4.4
     }
   ],
   "swsh-silver-tempest-booster-case": [
@@ -9063,6 +11563,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 3349.75,
+      "avgClearPrice": 2847,
+      "lowestDrop": 3349.75,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 3349.75,
+      "avgClearPrice": 2847,
+      "lowestDrop": 3349.75,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 3349.75,
       "avgClearPrice": 2847,
       "lowestDrop": 3349.75,
@@ -9141,6 +11661,26 @@
       "clearedCount": 0,
       "topStore": "PKMN Colosseum",
       "wowDeltaPct": 1.4
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 189.49,
+      "avgClearPrice": 144,
+      "lowestDrop": 144.99,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": 5.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 174.29,
+      "avgClearPrice": 144,
+      "lowestDrop": 144.99,
+      "clearedCount": 0,
+      "topStore": "PKMN Colosseum",
+      "wowDeltaPct": -8
     }
   ],
   "swsh-silver-tempest-etb-case": [
@@ -9213,6 +11753,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 22.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1800,
+      "avgClearPrice": 580,
+      "lowestDrop": 580,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 2000,
+      "avgClearPrice": 580,
+      "lowestDrop": 580,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 11.1
     }
   ],
   "swsh-crown-zenith-etb": [
@@ -9279,6 +11839,26 @@
     {
       "weekEnding": "2026-11-15",
       "timestamp": 1794808352711,
+      "marketPrice": 180,
+      "avgClearPrice": 104,
+      "lowestDrop": 115,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 180,
+      "avgClearPrice": 104,
+      "lowestDrop": 115,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
       "marketPrice": 180,
       "avgClearPrice": 104,
       "lowestDrop": 115,
@@ -9357,6 +11937,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 56.5
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 1800,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 1800,
+      "avgClearPrice": 978,
+      "lowestDrop": 1150,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "swsh-crown-zenith-bundle": [
@@ -9429,6 +12029,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": -38.1
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 132,
+      "avgClearPrice": 32,
+      "lowestDrop": 80,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 132,
+      "avgClearPrice": 32,
+      "lowestDrop": 80,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": 0
     }
   ],
   "me-30th-celebration-upc-night": [
@@ -9441,6 +12061,26 @@
       "clearedCount": 0,
       "topStore": "Mystic TCG",
       "wowDeltaPct": 1.8
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 391.01,
+      "avgClearPrice": 179.99,
+      "lowestDrop": 314,
+      "clearedCount": 0,
+      "topStore": "Double Infinity Gaming",
+      "wowDeltaPct": -2.7
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 355.15,
+      "avgClearPrice": 179.99,
+      "lowestDrop": 267,
+      "clearedCount": 0,
+      "topStore": "Card N All Gaming",
+      "wowDeltaPct": -9.2
     }
   ],
   "me-30th-celebration-upc-day": [
@@ -9453,6 +12093,26 @@
       "clearedCount": 0,
       "topStore": "CardsHQ",
       "wowDeltaPct": 16.6
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 369.57,
+      "avgClearPrice": 179.99,
+      "lowestDrop": 300,
+      "clearedCount": 0,
+      "topStore": "Spankys Card Shop",
+      "wowDeltaPct": -8.2
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 345.04,
+      "avgClearPrice": 179.99,
+      "lowestDrop": 232,
+      "clearedCount": 0,
+      "topStore": "Game Grid Lehi",
+      "wowDeltaPct": -6.6
     }
   ],
   "me-30th-celebration-upc": [
@@ -9465,6 +12125,26 @@
       "clearedCount": 0,
       "topStore": "Mystic TCG",
       "wowDeltaPct": -2
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 347.52,
+      "avgClearPrice": 179.99,
+      "lowestDrop": 315,
+      "clearedCount": 0,
+      "topStore": "TCGPlayer / LGS Baseline",
+      "wowDeltaPct": -2.9
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 312.81,
+      "avgClearPrice": 179.99,
+      "lowestDrop": 279.99,
+      "clearedCount": 0,
+      "topStore": "TCG Stadium",
+      "wowDeltaPct": -10
     }
   ],
   "me-phantasmal-flames-upc": [
@@ -9477,6 +12157,26 @@
       "clearedCount": 0,
       "topStore": "TCGPlayer / LGS Baseline",
       "wowDeltaPct": 0
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "timestamp": 1795411250093,
+      "marketPrice": 219.99,
+      "avgClearPrice": 119.99,
+      "lowestDrop": 135,
+      "clearedCount": 0,
+      "topStore": "CardPop USA",
+      "wowDeltaPct": 63
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "timestamp": 1797227566611,
+      "marketPrice": 225.62,
+      "avgClearPrice": 119.99,
+      "lowestDrop": 135,
+      "clearedCount": 0,
+      "topStore": "Shinobi Collectibles",
+      "wowDeltaPct": 2.6
     }
   ]
 }

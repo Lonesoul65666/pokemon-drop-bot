@@ -1,6 +1,6 @@
 {
   "schemaVersion": "5.0.0",
-  "updatedAt": "2026-11-17T04:21:50.992Z",
+  "updatedAt": "2026-11-17T04:31:09.620Z",
   "muteVaulted": true,
   "wallHunterMode": false,
   "liveDigestEnabled": true,
@@ -242,11 +242,11 @@
     },
     "me-delta-reign-etb": {
       "maxMarketBuyPrice": 93,
-      "owned": true,
-      "inVault": true,
-      "wallOwned": true,
+      "owned": false,
+      "inVault": false,
+      "wallOwned": false,
       "dadRipOwned": false,
-      "loganRipOwned": false,
+      "loganRipOwned": true,
       "autoPilotEnabled": true,
       "active": false
     },

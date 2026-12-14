@@ -42,3 +42,4 @@
 - `2026-11-12 19:26 CST` | **SAVE** (from `4569eae`) | V6 Phase 3 Complete: Dynamic Cost x Need x Trend UI, muted hold-off drawer, ETB-only wall pills, Vault buy links, and fuzzy search
 - `2026-11-15 10:55 CST` | **SAVE** (from `a93a6c2`) | 10/38 Wall sync, Delta mute, 30th UPC Umbreon-weighted sniper + Big-Box UPC gate, MinMax  ship, and ntfy fix
 - `2026-11-16 22:22 CST` | **SAVE** (from `2b5ff11`) | Lock $359.99 Mystic TCG 30th Night UPC win and switch UPCs to 1P MSRP only
+- `2026-12-14 13:48 CST` | **SAVE** (from `154e9dc`) | Pre-patch checkpoint before Big-Box wire coverage restore

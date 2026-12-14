@@ -35,7 +35,8 @@
         "retailerLine": "Mystic TCG (Qty 1 • Free Shipping • $0.00 TX Tax)",
         "priceLine": "$359.99 Total Landed ($12.00/pk • -$35.01 Under $395 Market)",
         "verdictBadge": "SEALED COLLECTOR TROPHY SECURED • 1P MSRP ONLY ARMED"
-      }
+      },
+      "isRipValueLeader": false
     },
     {
       "id": "trophy-twilight-masquerade-etb-n5f9qqh7w",
@@ -63,7 +64,7 @@
         "ripped": true,
         "onWall": true,
         "subsidized": false,
-        "sealedCase": false
+        "sealedCase": true
       },
       "fateSlots": {
         "loganWall": true,
@@ -75,7 +76,9 @@
         "retailerLine": "MinMaxGames (Order #N5F9QQH7W • Qty 3)",
         "priceLine": "$96.33 / ETB Landed ($285.00 + $4.00 Ship + $0.00 Tax = $289.00)",
         "verdictBadge": "LOGAN WALL + OFFICE SEALED + DAD RIP (10/38 WALL)"
-      }
+      },
+      "isRipValueLeader": false,
+      "memoryNote": "# strikes were good!!! Lets gooo!!! Moving up to 50 = )"
     },
     {
       "id": "trophy-me-delta-reign-booster-box-minmax",
@@ -99,7 +102,7 @@
       "pricePerPack": 4.92,
       "conqueredAt": "2026-11-15",
       "ruleOf3Status": {
-        "ripped": true,
+        "ripped": false,
         "onWall": false,
         "subsidized": false,
         "sealedCase": false
@@ -109,7 +112,8 @@
         "retailerLine": "MinMaxGames (Qty 2 • 72 Packs)",
         "priceLine": "$177.00 / Box Landed ($350.00 + $4.00 Ship + $0.00 Tax = $354.00 • $4.92/pk)",
         "verdictBadge": "DELTA REIGN CONQUERED & MUTED"
-      }
+      },
+      "isRipValueLeader": false
     },
     {
       "id": "trophy-me-delta-reign-etb-1794237410816",
@@ -200,5 +204,5 @@
       "memoryNote": "First live V4 Defcon-1 MSRP Override catch! Sniped at 10:53 PM from Cooperstown Cards to rip with Logan!"
     }
   ],
-  "updatedAt": "2026-11-17T04:21:50.978Z"
+  "updatedAt": "2026-11-17T04:32:03.466Z"
 }
